@@ -2,12 +2,12 @@ import http from 'node:http'
 import fs from 'node:fs'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('.',import.meta.url)))
-const mime={xml:'application/xml; charset=utf-8',html:'text/html; charset=utf-8',js:'text/javascript',css:'text/css',mp3:'audio/mpeg',png:'image/png',svg:'image/svg+xml',txt:'text/plain'}
+const mime={ico:'image/x-icon',xml:'application/xml; charset=utf-8',html:'text/html; charset=utf-8',js:'text/javascript',css:'text/css',mp3:'audio/mpeg',png:'image/png',svg:'image/svg+xml',txt:'text/plain'}
 http.createServer((req,res)=>{
  const route=req.url.split('?')[0].slice(1)
  const path=/^(ar|fr|ur|id|tr|es|bn|ms|ru|it|zh|nl)\/?$/.test(route)?'index.html':route||'index.html'
  const entry=/^(ar|fr|ur|id|tr|es|bn|ms|ru|it|zh|nl)\/?$/.test(route)?route.slice(0,2)+'/index.html':path
- if(!/^(sitemap\.xml|audio\/\d{3}\.mp3|[\w-]+\.(html|css|js|svg|png|txt))$/.test(path)||!fs.existsSync(entry)){
+ if(!/^(sitemap\.xml|audio\/\d{3}\.mp3|[\w-]+\.(html|css|js|svg|png|txt|ico))$/.test(path)||!fs.existsSync(entry)){
   res.writeHead(404);return res.end()
  }
  const size=fs.statSync(entry).size
