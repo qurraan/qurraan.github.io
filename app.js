@@ -282,12 +282,28 @@ if('mediaSession' in navigator){
  session.setActionHandler('previoustrack',()=>move(-1))
 }
 const dock=$('.dock')
-const expand=button('chevron-down','',()=>{
- const open=dock.classList.toggle('expanded')
- expand.title=open?t('Close player'):t('Now playing')
-})
-expand.title=t('Now playing')
+const expand=button('chevron-down','',()=>setExpanded(!dock.classList.contains('expanded')))
 expand.id='expand'
-dock.append(expand)
-$('#queue').addEventListener('click',()=>{if(dock.classList.contains('expanded'))expand.click()})
+const nowLabel=document.createElement('div')
+nowLabel.className='nowLabel'
+dock.append(nowLabel,expand)
+function updateDockLabels(){
+ const open=dock.classList.contains('expanded')
+ nowLabel.textContent=t('Now playing')
+ expand.title=t(open?'Minimize player':'Now playing')
+ expand.setAttribute('aria-label',expand.title)
+ expand.setAttribute('aria-expanded',String(open))
+}
+function setExpanded(open){
+ dock.classList.toggle('expanded',open)
+ for(const el of document.querySelectorAll('header,main,.skip'))el.inert=open
+ updateDockLabels()
+ if(open)dock.scrollTop=0
+}
+updateDockLabels()
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&dock.classList.contains('expanded')){setExpanded(false);expand.focus()}
+})
+matchMedia('(max-width:680px)').addEventListener('change',()=>setExpanded(false))
+$('#queue').addEventListener('click',()=>setExpanded(false))
 $('.collection').addEventListener('scroll',()=>popup.hidden=true)

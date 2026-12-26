@@ -1021,20 +1021,7 @@ const translations={
   "正在播放",
   "Nu afgespeeld"
  ],
- "Close player": [
-  "إغلاق المشغل",
-  "Fermer le lecteur",
-  "پلیئر بند کریں",
-  "Tutup pemutar",
-  "Oynatıcıyı kapat",
-  "Cerrar reproductor",
-  "প্লেয়ার বন্ধ করুন",
-  "Tutup pemain",
-  "Закрыть плеер",
-  "Chiudi lettore",
-  "关闭播放器",
-  "Speler sluiten"
- ],
+ "Minimize player": ["تصغير المشغل", "Réduire le lecteur", "پلیئر چھوٹا کریں", "Kecilkan pemutar", "Oynatıcıyı küçült", "Minimizar reproductor", "প্লেয়ার ছোট করুন", "Kecilkan pemain", "Свернуть плеер", "Riduci lettore", "最小化播放器", "Speler minimaliseren"],
  "Language": [
   "اللغة",
   "Langue",
@@ -1115,7 +1102,7 @@ function localizePage(){
   const node=Array.from($(sel).childNodes).find(n=>n.nodeType===3&&n.textContent.trim())
   if(node)node.textContent=t(key)
  }
- const titles={language:'Language',menu:'My library',close:'Close library',add:'New playlist',shuffle:'Shuffle play',save:'Add to playlist',more:'Collection options',prev:'Previous',next:'Next',mix:'Shuffle',queue:'Playing Next',loop:['Repeat off','Repeat all','Repeat one'][repeat],full:document.fullscreenElement?'Exit full screen':'Full screen',expand:dock.classList.contains('expanded')?'Close player':'Now playing'}
+ const titles={language:'Language',menu:'My library',close:'Close library',add:'New playlist',shuffle:'Shuffle play',save:'Add to playlist',more:'Collection options',prev:'Previous',next:'Next',mix:'Shuffle',queue:'Playing Next',loop:['Repeat off','Repeat all','Repeat one'][repeat],full:document.fullscreenElement?'Exit full screen':'Full screen'}
  for(const [id,key] of Object.entries(titles))$('#'+id).title=t(key)
  for(const [id,key] of Object.entries({search:'Search surahs',name:'Playlist name',reader:'Reciter',seek:'Playback position',volume:'Volume'})){
   const el=$('#'+id)
@@ -1123,7 +1110,7 @@ function localizePage(){
   if(el.hasAttribute('placeholder'))el.placeholder=t(key)
  }
  closeNav();popup.hidden=true
- render();volume()
+ render();volume();updateDockLabels()
  $('#track').textContent=chapterName(current)
  $('#artist').textContent=reciterName()
  if(navigator.mediaSession?.metadata){
