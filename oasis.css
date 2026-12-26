@@ -1,0 +1,52 @@
+body{--wrap:min(92%,1380px);--paper:#11231d;--ink:#fff9e9;--quiet:#ced5cb;--line:#ffffff26;--gold:#ebc383;--wash:#28463a;--surface:#19322b;grid-template-columns:minmax(0,1fr);background:linear-gradient(90deg,#071e16db,#0b221b58 58%,#0a211951),url(landscape.png) 74% center/cover}
+.logo img{filter:brightness(1.7)}
+#menu,.links{background:#0d261f73;backdrop-filter:blur(16px);border-radius:50px}
+.links{padding:0 24px;gap:30px}
+.links button{color:#fff9ed}
+section{background:none;border-radius:0}
+section:before{content:none}
+.album{max-width:100%}
+.collection{background:#0c211dd6;backdrop-filter:blur(20px);border:1px solid var(--line);padding:0 22px;border-radius:24px}
+.bar{background:#102b24;position:sticky;top:0;padding:19px 0 16px;box-shadow:0 0 0 22px #102b24;clip-path:inset(0 -22px 0 -22px)}
+.row{min-height:67px}
+.row .trackname{min-width:0;overflow-wrap:anywhere}
+.dock{margin:6px 2% 8px;border-radius:20px;background:#0a241edb;backdrop-filter:blur(24px);border:1px solid var(--line);z-index:2}
+#play:disabled,#shuffle:disabled{opacity:.5}
+@media(min-width:960px){
+ main{width:var(--wrap);margin:0 auto;display:grid;grid-template-columns:39% 57%;gap:4%;align-items:start;grid-template-rows:100%}
+ section{width:100%;margin:0;min-height:100%;padding:0}
+ .collection{width:100%;margin:0;overflow:auto;height:100%;scrollbar-width:thin;scrollbar-color:#ebc38366 transparent}
+ .search{max-width:31%}
+ #save{display:none}
+ .row{grid-template-columns:10% 1fr 19% 14% 9% 7%;padding:0 4px}
+ .row>span:nth-child(4){display:none}
+ .duration{grid-column:4}
+ .star{grid-column:5}
+ .options{grid-column:6}
+}
+@media(max-width:1100px){
+ .bar{gap:5px}
+ #sort span{display:none}
+ #sort{width:42px;padding:0}
+ .actions button{padding:0 16px}
+}
+@media(max-width:959px){
+ section{min-height:310px}
+ .collection{padding:0 12px}
+}
+@media(max-width:680px){
+ body{background-position:79% center}
+ .bar{padding:12px 0;gap:2px}
+ .row{min-height:64px}
+ #sort{width:30px}
+ .search{width:42%}
+ section{text-shadow:0 1px 5px #0008;padding:15px 8px 27px;min-height:264px;align-items:center}
+ .dock{margin:0 6px 5px}
+ .dock.expanded{margin:0}
+ .actions{gap:8px}
+ .actions button{font-size:14px;padding:0 16px}
+}
+@media(max-width:959px){
+ body{background-image:linear-gradient(90deg,#041e17e0,#0b241b90 55%,#0a211926),url(landscape.png)}
+ #shuffle,#menu{background:#0b261ed9}
+}

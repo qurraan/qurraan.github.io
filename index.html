@@ -1,18 +1,45 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quran</title>
-<meta name="description" content="Stream all 114 surahs of the Holy Quran recited by Mishary Rashid Alafasy.">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css?v=6">
-<script defer src="data.js?v=6"></script><script defer src="app.js?v=6"></script>
+<title>Quran – Listen to all 114 surahs</title>
+<meta name="description" content="Listen to all 114 surahs of the Holy Quran with 10 reciters. Search in Arabic or English, save favorites and create playlists.">
+<link rel="canonical" href="https://qurraan.github.io/">
+<link rel="alternate" hreflang="en" href="https://qurraan.github.io/">
+<link rel="alternate" hreflang="ar" href="https://qurraan.github.io/ar/">
+<link rel="alternate" hreflang="fr" href="https://qurraan.github.io/fr/">
+<link rel="alternate" hreflang="ur" href="https://qurraan.github.io/ur/">
+<link rel="alternate" hreflang="id" href="https://qurraan.github.io/id/">
+<link rel="alternate" hreflang="tr" href="https://qurraan.github.io/tr/">
+<link rel="alternate" hreflang="es" href="https://qurraan.github.io/es/">
+<link rel="alternate" hreflang="bn" href="https://qurraan.github.io/bn/">
+<link rel="alternate" hreflang="ms" href="https://qurraan.github.io/ms/">
+<link rel="alternate" hreflang="ru" href="https://qurraan.github.io/ru/">
+<link rel="alternate" hreflang="it" href="https://qurraan.github.io/it/">
+<link rel="alternate" hreflang="zh" href="https://qurraan.github.io/zh/">
+<link rel="alternate" hreflang="nl" href="https://qurraan.github.io/nl/">
+<link rel="alternate" hreflang="x-default" href="https://qurraan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quran – Listen to all 114 surahs">
+<meta property="og:description" content="Listen to all 114 surahs of the Holy Quran with 10 reciters. Search in Arabic or English, save favorites and create playlists.">
+<meta property="og:url" content="https://qurraan.github.io/">
+<meta property="og:image" content="https://qurraan.github.io/landscape.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css?v=12">
+<script defer src="/data.js?v=12"></script>
+<link rel="stylesheet" href="/oasis.css">
+<script defer src="/readers.js"></script>
+<script defer src="/languages.js?v=12"></script>
+<script defer src="/app.js?v=12"></script><link rel="stylesheet" href="/picker.css"><script defer src="/picker.js"></script>
+<link rel="stylesheet" href="/locale.css?v=12">
 </head>
 <body>
 <a class="skip" href="#songs">Skip to surahs</a>
 <header>
-<div class="logo"><img src="mark.svg" alt="">Quran</div>
+<div class="logo"><img src="/mark.svg" alt="">Quran</div>
 <div class="links"><button id="home">Listen</button><button id="profile">Favorites</button><button id="history">History</button></div>
-<div class="tools"><button id="theme" title="Dark mode" data-icon="moon"></button><button id="menu" title="My library" aria-expanded="false"><span data-icon="library-big"></span>My Library</button></div>
+<div class="tools"><div class="language"><button id="language" aria-expanded="false" aria-controls="languages" title="Language"><span data-icon="globe"></span><b id="code">EN</b><span data-icon="chevron-down"></span></button>
+<div id="languages" hidden><a href="/" hreflang="en" lang="en">English</a><a href="/ar/" hreflang="ar" lang="ar">العربية</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ur/" hreflang="ur" lang="ur">اردو</a><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/bn/" hreflang="bn" lang="bn">বাংলা</a><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a><a href="/ru/" hreflang="ru" lang="ru">Русский</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/zh/" hreflang="zh" lang="zh">中文</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></div></div><button id="menu" title="My library" aria-expanded="false"><span data-icon="library-big"></span>My Library</button></div>
 </header>
 <div id="shade"></div>
 <aside>
@@ -24,9 +51,9 @@
 <main>
 <section>
 <div class="album">
-<div id="kind"></div>
+<div id="kind">Complete recitation</div>
 <h1 id="title">The Holy Quran</h1>
-<div class="meta">Mishary Rashid Alafasy<span id="meta"></span></div>
+<div class="meta"><label class="reader"><span data-icon="headphones"></span><select aria-label="Reciter" id="reader"></select><span data-icon="chevron-down"></span></label></div>
 <div class="actions">
 <button id="play" class="solid" title="Play" data-icon="play"></button>
 <button id="shuffle" title="Shuffle play"><span data-icon="shuffle"></span>Shuffle</button>
@@ -41,13 +68,13 @@
 <button id="more" title="Collection options" data-icon="ellipsis"></button>
 </div>
 <div id="songs" tabindex="-1"></div>
-<footer>Recitations from <a href="https://www.mp3quran.net/eng/afs">MP3Quran</a> · Chapter names from <a href="https://quran.com">Quran.com</a></footer>
+
 </div>
 </main>
 <div class="dock">
-<div class="player"><img src="cover.png" alt=""><div class="info">
+<div class="player"><img src="/cover.png" alt=""><div class="info">
 <strong id="track"></strong><small id="artist">Mishary Rashid Alafasy</small></div>
-<button id="like" title="Add to Liked Surahs" data-icon="circle-plus"></button></div>
+<button id="like" title="Add to Favorites" data-icon="circle-plus"></button></div>
 <div class="middle"><div class="controls">
 <button id="mix" title="Shuffle" data-icon="shuffle"></button>
 <button id="prev" title="Previous" data-icon="skip-back"></button>
