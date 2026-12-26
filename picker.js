@@ -14,7 +14,7 @@
  const panel=document.createElement('dialog')
  panel.id='reciterPanel'
  panel.setAttribute('aria-labelledby','readerHeading')
- panel.innerHTML='<div class="scenery"><h2 id="readerHeading">Choose a reciter</h2><button title="Close" aria-label="Close reciter list">'+icon('x')+'</button></div><label class="filterReaders">'+icon('search')+'<input type="search" autocomplete="off" dir="auto" aria-label="Search reciters" placeholder="Search in English or Arabic"></label><div class="readerOptions"></div>'
+ panel.innerHTML='<div class="scenery"><h2 id="readerHeading">Choose a reciter</h2><button title="Close" aria-label="Close reciter list">'+icon('chevron-down')+'</button></div><label class="filterReaders">'+icon('search')+'<input type="search" autocomplete="off" dir="auto" aria-label="Search reciters" placeholder="Search in English or Arabic"></label><div class="readerOptions"></div>'
  document.body.append(panel)
  const input=panel.querySelector('input'), options=panel.querySelector('.readerOptions')
  function translatePicker(){

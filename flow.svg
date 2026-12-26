@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+<linearGradient id="ground" x2=".93" y2=".52"><stop stop-color="#1b7560"/><stop offset=".33" stop-color="#0f4d3f"/><stop offset=".72" stop-color="#082d29"/><stop offset="1" stop-color="#20694d"/></linearGradient>
+<linearGradient id="silk" x2=".8" y2=".48"><stop stop-color="#20785f"/><stop offset=".27" stop-color="#104936"/><stop offset=".55" stop-color="#0c372d"/><stop offset=".88" stop-color="#22846b"/><stop offset="1" stop-color="#0f473a"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#a7762e"/><stop offset=".14" stop-color="#ffe29b"/><stop offset=".34" stop-color="#a57f43"/><stop offset=".6" stop-color="#e2b974"/><stop offset=".86" stop-color="#fff0b4"/><stop offset="1" stop-color="#ba8c3c"/></linearGradient>
+<path id="line" d="M-20 350 C370 -15 730 495 1230 240 S1700 -70 2000 -40"/>
+<path id="fold" d="M-20 350 C370 -15 730 495 1230 240 S1700 -70 2000 -40 V-1500H-20Z"/>
+</defs>
+<path fill="url(#ground)" d="M0 0H1920V1080H0Z"/>
+<use xlink:href="#fold" y="1100" fill="url(#silk)" opacity=".82"/>
+<use xlink:href="#fold" y="820" fill="url(#silk)" opacity=".82"/>
+<use xlink:href="#fold" y="700" fill="url(#silk)" opacity=".82"/>
+<use xlink:href="#fold" y="-35" fill="url(#silk)" opacity=".82"/>
+<use xlink:href="#fold" y="-120" fill="url(#silk)" opacity=".82"/>
+<use xlink:href="#fold" y="-205" fill="url(#silk)" opacity=".82"/>
+<use xlink:href="#line" y="-205" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+<use xlink:href="#line" y="-120" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+<use xlink:href="#line" y="-35" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<use xlink:href="#line" y="700" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<use xlink:href="#line" y="820" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+<use xlink:href="#line" y="1100" fill="none" stroke="url(#gold)" stroke-width="1.6"/>
+<use xlink:href="#line" y="-192" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-182" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-172" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-162" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-152" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-142" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-132" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-122" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-110" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-102" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-94" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-86" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-78" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-70" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-62" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-54" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="-46" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="710" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="720" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="730" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="740" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="750" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="760" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="770" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="780" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="790" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="800" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="810" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="850" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="874" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="898" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="922" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="946" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="970" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="994" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="1018" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="1042" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="1066" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+<use xlink:href="#line" y="1090" fill="none" stroke="url(#gold)" stroke-width="1" opacity=".38"/>
+</svg>

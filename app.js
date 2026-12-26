@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s)
-const icon=name=>'<svg aria-hidden="true"><use href="/icons.svg#'+name+'"/></svg>'
+const icon=name=>'<svg aria-hidden="true"><use href="/icons.svg?v=14#'+name+'"/></svg>'
 document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon))
 const audio=$('audio'),popup=$('#popup'),dialog=$('dialog')
 const all=tracks.map(t=>t[0]),get=id=>tracks[id-1]
@@ -53,7 +53,7 @@ document.onfullscreenchange=()=>{
  $('#full').title=document.fullscreenElement?t('Exit full screen'):t('Full screen')
 }
 $('#sort').onclick=e=>menu(e.currentTarget,['Default','Title','Duration','Ayahs'].map(key=>[key===sort?'check':'arrow-up-down',t(key),()=>{sort=key;render()}]))
-$('#save').onclick=e=>menu(e.currentTarget,[['plus',t('New playlist with all tracks'),()=>newList([...visible])],...state.lists.map(p=>['list-music',p.name,()=>{p.ids=[...new Set([...p.ids,...visible])];save();render()}])])
+$('#save').onclick=e=>menu(e.currentTarget,[['pen-line',t('New playlist with all tracks'),()=>newList([...visible])],...state.lists.map(p=>['list-music',p.name,()=>{p.ids=[...new Set([...p.ids,...visible])];save();render()}])])
 $('#like').onclick=()=>favorite(current)
 $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',document.body.classList.toggle('open'))
 function closeNav(){document.body.classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}
@@ -70,7 +70,7 @@ function render(){
  names.forEach((name,i)=>{
   if((filter==='albums'&&i!==0)||(filter==='playlists'&&i===0))return
   const b=document.createElement('button')
-  b.innerHTML='<span class="tile">'+(i===0?'<img src="/cover.png" alt="">':icon(i===1?'heart':i===2?'history':'list-music'))+'</span><span class="details"><b></b><small></small></span>'
+  b.innerHTML='<span class="tile">'+(i===0?'<img src="/book.png" alt="">':icon(i===1?'heart':i===2?'history':'list-music'))+'</span><span class="details"><b></b><small></small></span>'
   b.querySelector('b').textContent=name
   const n=i===1?state.favorites.length:i===2?state.recent.length:i>2?state.lists[i-3].ids.length:0
   b.querySelector('small').textContent=i===0?reciterName():(i===2?t('History'):t('Playlist'))+' • '+chapterCount(n)
@@ -78,7 +78,7 @@ function render(){
   b.classList.toggle('selected',i===page)
   ;(i<3?nav:lists).append(b)
  })
- if(!state.lists.length&&filter!=='albums')lists.append(button('plus',t('New Playlist'),()=>newList()))
+ if(!state.lists.length&&filter!=='albums')lists.append(button('pen-line',t('New Playlist'),()=>newList()))
  const query=$('#search').value.trim()
 
  visible=query?all.filter(id=>[...get(id).slice(1,4),chapterTitles[lang]?.[id-1]||''].some(s=>clean(s).includes(clean(query)))||id===Number(clean(query)))
@@ -147,7 +147,7 @@ function menu(el,items){
 document.addEventListener('click',()=>popup.hidden=true,true)
 $('main').addEventListener('scroll',()=>popup.hidden=true)
 $('#more').onclick=e=>{
- const items=[['plus',t('New Playlist'),()=>newList()],['list-music',t('Playing Next'),()=>select(-1)]]
+ const items=[['pen-line',t('New Playlist'),()=>newList()],['list-music',t('Playing Next'),()=>select(-1)]]
  if(page>=3&&!$('#search').value)items.push(['trash-2',t('Delete Playlist'),()=>{
   if(confirm(t('Delete this playlist?'))){state.lists.splice(page-3,1);save();select(0)}
  }])
@@ -161,7 +161,7 @@ $('#songs').onclick=e=>{
  const more=e.target.closest('.options')
  if(more)return menu(more,[
   ['heart',state.favorites.includes(id)?t('Remove from Favorites'):t('Add to Favorites'),()=>favorite(id)],
-  ['plus',t('Add to New Playlist'),()=>newList(id)],
+  ['pen-line',t('Add to New Playlist'),()=>newList(id)],
   ...state.lists.map(p=>['list-music',(p.ids.includes(id)?t('Remove from'):t('Add to'))+' '+p.name,()=>{
    if(p.ids.includes(id))p.ids.splice(p.ids.indexOf(id),1)
    else p.ids.push(id)
@@ -263,7 +263,7 @@ seek.oninput=()=>{
 }
 function volume(){
  audio.volume=vol.value;fill(vol)
- $('#mute').innerHTML=icon(audio.muted||!audio.volume?'volume-x':'volume-2')
+ $('#mute').innerHTML=icon(audio.muted||!audio.volume?'volume':'volume-2')
  $('#mute').title=audio.muted?t('Unmute'):t('Mute')
 }
 vol.oninput=()=>{audio.muted=false;volume()}
@@ -276,7 +276,7 @@ volume();showTrack();render()
 if('mediaSession' in navigator){
  const session=navigator.mediaSession
  audio.addEventListener('playing',()=>{
-  session.metadata=new MediaMetadata({title:chapterName(current),artist:reciterName(),album:t('The Holy Quran'),artwork:[{src:'/cover.png',type:'image/png'}]})
+  session.metadata=new MediaMetadata({title:chapterName(current),artist:reciterName(),album:t('The Holy Quran'),artwork:[{src:'/book.png',type:'image/png'}]})
  })
  session.setActionHandler('nexttrack',()=>move(1))
  session.setActionHandler('previoustrack',()=>move(-1))

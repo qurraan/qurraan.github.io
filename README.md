@@ -4,7 +4,7 @@
 
 Stream all 114 surahs with your choice of ten reciters in the Hafs ‘an ‘Asim narration. Select a surah to start listening, or choose **Play all** to begin with Al-Fatihah.
 
-[![Open the Quran player](landscape.png)](https://qurraan.github.io/)
+[![Open the Quran player](flow.png)](https://qurraan.github.io/)
 
 English is the default. The language menu also offers Arabic, French, Urdu, Indonesian, Turkish, Spanish, Bengali, Malay, Russian, Italian, Chinese and Dutch. Changing the interface language keeps the Arabic recitation playing.
 

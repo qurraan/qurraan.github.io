@@ -26,7 +26,7 @@ header{justify-content:space-between;position:relative}
 #menu svg,#sort svg,.search svg{width:18px;height:18px}
 main{overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 section{position:relative;isolation:isolate;background:#162e20 linear-gradient(90deg,#081e17aa,transparent 73%);border-radius:24px;overflow:hidden;color:ivory;display:flex;align-items:center;min-height:clamp(270px,23vw,345px);padding:38px 4%}
-section:before{position:absolute;content:'';inset:0;z-index:-1;background:linear-gradient(90deg,#061e16a8,#06211660 35%,transparent 70%),url(landscape.png) center 53%/cover}
+section:before{position:absolute;content:'';inset:0;z-index:-1;background:linear-gradient(90deg,#061e16a8,#06211660 35%,transparent 70%),url(flow.svg) center 53%/cover}
 .album{max-width:80%}
 #kind{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#eed293;font-weight:600}
 #kind:before{content:'';width:32px;height:1px;background:#e6bf76}
@@ -118,7 +118,7 @@ body{grid-template-rows:65px minmax(0,1fr) 94px}
 .logo{font-size:26px;gap:6px}.logo img{width:35px;height:35px}
 .links{display:none}
 section{padding:24px 18px;min-height:260px;align-items:end;border-radius:17px}
-section:before{background:linear-gradient(0deg,#061b14f5,#061b1480 45%,transparent 85%),url(landscape.png) 84% 50%/cover}
+section:before{background:linear-gradient(0deg,#061b14f5,#061b1480 45%,transparent 85%),url(flow.svg) 84% 50%/cover}
 .album{max-width:100%}
 #kind{font-size:9px;letter-spacing:.17em}
 h1{font-size:clamp(30px,8.8vw,46px);margin:10px 0 4px}
@@ -173,7 +173,7 @@ h2{font-size:24px;margin-right:5px}
 #shade{position:fixed}
 #close{width:40px;height:44px}
 @media(max-width:680px){
- section:before{background:linear-gradient(90deg,#071e16a6,transparent 91%),linear-gradient(0deg,#061b14fa,#061b1466 53%,transparent 85%),url(landscape.png) 84% 50%/cover}
+ section:before{background:linear-gradient(90deg,#071e16a6,transparent 91%),linear-gradient(0deg,#061b14fa,#061b1466 53%,transparent 85%),url(flow.svg) 84% 50%/cover}
  .album{text-shadow:0 1px 5px #00170faa}
  #meta{font-size:0}
  #meta::after{content:attr(data-text);font-size:12px}

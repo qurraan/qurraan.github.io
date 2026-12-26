@@ -56,10 +56,10 @@ header{z-index:4}
  .bar .search{max-width:44%}
  .actions button{gap:5px;padding:0 10px}
 }
-html[dir=rtl] body{background-image:linear-gradient(270deg,#071e16db,#0b221b58 58%,#0a211951),url(landscape.png)}
+html[dir=rtl] body{background-image:linear-gradient(270deg,#071e16db,#0b221b58 58%,#0a211951),url(flow.svg)}
 html[dir=rtl] #menu{background:#0b261ed9}
 @media(max-width:680px){
- html[dir=rtl] body{background-image:linear-gradient(270deg,#041e17e0,#0b241b90 55%,#0a211926),url(landscape.png)}
+ html[dir=rtl] body{background-image:linear-gradient(270deg,#041e17e0,#0b241b90 55%,#0a211926),url(flow.svg)}
  .bar .search{padding-inline:8px;gap:4px}
 }
 @media(min-width:960px) and (max-width:1250px){

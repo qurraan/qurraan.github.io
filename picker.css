@@ -6,10 +6,10 @@
 .reciterTrigger>svg{margin-left:12px;color:#f0cd8d;width:18px}
 .sound,.readerMark,.selectedMark{display:grid;place-items:center}
 .sound{background:#f2d8a626;color:#f3cf90;width:40px;height:40px;border-radius:50%;flex:none}
-#reciterPanel{color-scheme:dark;box-sizing:border-box;width:min(570px,94vw);max-width:none;max-height:90dvh;overflow:hidden;border-radius:24px;border:1px solid #d6be815c;padding:0;box-shadow:0 32px 100px #00180ed9;background:linear-gradient(150deg,#193e35fa,#09251ffc 80%),url(pattern.svg);color:#fff6e3}
+#reciterPanel{color-scheme:dark;box-sizing:border-box;width:min(570px,94vw);max-width:none;max-height:90dvh;overflow:hidden;border-radius:24px;border:1px solid #d6be815c;padding:0;box-shadow:0 32px 100px #00180ed9;background:linear-gradient(150deg,#193e35fa,#09251ffc 80%);color:#fff6e3}
 #reciterPanel[open]{display:flex;flex-direction:column}
 #reciterPanel::backdrop{background:#04130f91;backdrop-filter:blur(7px)}
-.scenery{min-height:clamp(80px,15vh,140px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px 16px 26px;background:linear-gradient(90deg,#0a261eee,#0a261e1a 80%),linear-gradient(0deg,#12352b,transparent 44%),url(landscape.png) 80% 50%/cover}
+.scenery{min-height:clamp(80px,15vh,140px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px 16px 26px;background:linear-gradient(90deg,#0a261eee,#0a261e1a 80%),linear-gradient(0deg,#12352b,transparent 44%),url(flow.svg) 80% 50%/cover}
 #readerHeading{font:400 clamp(25px,5vw,36px) Georgia,serif;letter-spacing:-1px;text-shadow:0 2px 12px #0e2118}
 .scenery button{align-self:start;border-radius:50%;width:39px;height:39px;border:1px solid #ffffff4a;background:#0d2820bc;color:white}
 .filterReaders{margin:16px 22px 10px;display:flex;align-items:center;gap:12px;border:1px solid #e5d4ad40;border-radius:14px;padding:0 14px;background:#071d18aa;color:#e6c78f}
