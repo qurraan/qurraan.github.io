@@ -1,10 +1,10 @@
 # Quran
 
-**[Listen to the Quran on GitHub Pages](https://quranpath.github.io/quran.github.io/)**
+**[Listen to the Quran on GitHub Pages](https://qurraan.github.io/)**
 
 Stream all 114 surahs recited by Mishary Rashid Alafasy in the Hafs ‘an ‘Asim narration. Select a surah to start listening, or choose **Play all** to begin with Al-Fatihah.
 
-[![Open the Quran player](landscape.png)](https://quranpath.github.io/quran.github.io/)
+[![Open the Quran player](landscape.png)](https://qurraan.github.io/)
 
 ## Using the player
 
