@@ -17,9 +17,3 @@ English is the default. The language menu also offers Arabic, French, Urdu, Indo
 - On a phone, tap the current surah in the bottom player to expand the controls.
 
 Your library is saved in the current browser on this device.
-
-## Hosting and credits
-
-GitHub Pages serves the website from the root of the `main` branch. The player streams audio on demand from [MP3Quran](https://www.mp3quran.net/eng), so listening requires an internet connection.
-
-Chapter names and verse counts come from [Quran.com](https://api.quran.com/api/v4/chapters). The player uses [Lucide icons](lucide-license.txt) and original AI-generated artwork.
